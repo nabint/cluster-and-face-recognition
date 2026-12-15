@@ -1,0 +1,16 @@
+method,true_subject,predicted_s1,predicted_s2,predicted_s3,predicted_s4,predicted_s5
+PCA_4,s1,2,0,0,0,1
+PCA_4,s2,0,3,0,0,0
+PCA_4,s3,0,0,2,0,1
+PCA_4,s4,1,0,0,2,0
+PCA_4,s5,0,0,0,0,3
+PCA_20,s1,3,0,0,0,0
+PCA_20,s2,0,3,0,0,0
+PCA_20,s3,0,0,3,0,0
+PCA_20,s4,1,0,0,2,0
+PCA_20,s5,0,0,0,0,3
+Fisherfaces,s1,2,0,0,1,0
+Fisherfaces,s2,0,3,0,0,0
+Fisherfaces,s3,0,0,3,0,0
+Fisherfaces,s4,0,0,0,3,0
+Fisherfaces,s5,0,0,0,1,2
